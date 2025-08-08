@@ -8,3 +8,8 @@ venv\Scripts\activate
 
 # Cài đặt libs
 pip install -r requirements2.txt
+
+#chạy chương trình
+python main.py
+
+#Hoặc có thể chạy thẳng file colab cho nhanh: DGCNN_MrTuan_fixed.ipynb (nhớ thay đổi chương trình chạy sang GPU-T4)
