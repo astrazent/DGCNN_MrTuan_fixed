@@ -1,7 +1,3 @@
-Chắc chắn rồi! Dưới đây là một tệp README.md chi tiết và chuyên nghiệp cho dự án OccupationalDiseaseWebAPI. Tệp này giải thích rõ ràng về mục đích, công nghệ, cấu trúc, cách cài đặt và cách sử dụng API.
-
-Bạn có thể sao chép toàn bộ nội dung dưới đây và dán vào tệp README.md trong thư mục gốc của dự án trên GitHub.
-
 Occupational Disease Web API 🩺
 
 ![alt text](https://img.shields.io/badge/.NET-8.0-blueviolet)
